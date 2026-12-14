@@ -1,0 +1,20 @@
+/* Gul do'koni: pushti mavzu */
+:root { --btn: #c2185b; --sale: #d9381e; --card: #fdf2f6; }
+.head h1 { color: #c2185b; letter-spacing: .16em; }
+.chip.on { border-bottom-color: #c2185b; color: #c2185b; }
+button.add { border-color: #c2185b; color: #c2185b; }
+button.add:active { background: #c2185b; color: #fff; }
+.step { border-color: #c2185b; }
+.hero.plain { aspect-ratio: auto; min-height: 190px; max-height: none;
+  background: linear-gradient(135deg, #c2185b 0%, #f48fb1 100%); }
+.hero.plain .txt { position: static; padding: 34px 20px 28px; }
+.hero.plain .txt b { font-weight: 700; font-size: 25px; }
+.hero.plain .txt button { background: #fff; color: #c2185b; font-weight: 700; }
+.ph { font-size: 64px; aspect-ratio: 1 / 1; }
+.pic { aspect-ratio: 1 / 1; }
+.ph.big { font-size: 120px; aspect-ratio: 4 / 3; }
+.grid { gap: 14px 6px; padding: 0 6px; }
+.card { border: 1px solid #f3dce5; }
+.card .ph { border-bottom: 1px solid #f3dce5; }
+.info { padding: 8px 10px 10px; }
+.unit { color: var(--hint); font-size: 11px; }
