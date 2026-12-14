@@ -39,7 +39,7 @@
   function picture(p, cls) {
     const ph = () => h('div', { class: 'ph', style: p.bg ? 'background:' + p.bg : null, onclick: () => openProduct(p.id) }, icon(p));
     if (!p.photo) return ph();
-    const img = h('img', { class: cls || 'pic', src: 'photos/' + p.photo, alt: p.name, loading: 'lazy',
+    const img = h('img', { class: cls || 'pic', src: '' + p.photo, alt: p.name, loading: 'lazy',
                            onclick: () => openProduct(p.id) });
     img.addEventListener('error', () => img.replaceWith(ph()));
     return img;
@@ -49,14 +49,14 @@
   function media(p) {
     const slides = [];
     if (p.video) {
-      const v = h('video', { class: 'm', src: 'photos/' + p.video, poster: p.photo ? 'photos/' + p.photo : null,
+      const v = h('video', { class: 'm', src: '' + p.video, poster: p.photo ? '' + p.photo : null,
                              loop: '', playsinline: '', controls: '', preload: 'metadata' });
       v.muted = true;
       v.autoplay = true;
       slides.push(v);
     }
-    if (p.photo) slides.push(h('img', { class: 'm', src: 'photos/' + p.photo, alt: p.name }));
-    (p.extra || []).forEach(f => slides.push(h('img', { class: 'm', src: 'photos/' + f, alt: p.name, loading: 'lazy' })));
+    if (p.photo) slides.push(h('img', { class: 'm', src: '' + p.photo, alt: p.name }));
+    (p.extra || []).forEach(f => slides.push(h('img', { class: 'm', src: '' + f, alt: p.name, loading: 'lazy' })));
     if (!slides.length) return h('div', { class: 'ph big', style: p.bg ? 'background:' + p.bg : null }, icon(p));
     const strip = h('div', { class: 'strip' }, ...slides);
     if (slides.length === 1) return strip;
@@ -97,7 +97,7 @@
     const heroP = Object.values(products).find(p => p.video);
     let hero = null;
     if (heroP) {
-      const v = h('video', { src: 'photos/' + heroP.video, poster: heroP.photo ? 'photos/' + heroP.photo : null,
+      const v = h('video', { src: '' + heroP.video, poster: heroP.photo ? '' + heroP.photo : null,
                              loop: '', playsinline: '', preload: 'auto' });
       v.muted = true; v.autoplay = true;
       hero = h('div', { class: 'hero' }, v, h('div', { class: 'shade' }),
@@ -172,7 +172,7 @@
     const rows = Object.keys(cart).map(id => {
       const p = products[id];
       return h('div', { class: 'row' },
-        p.photo ? h('img', { class: 'thumb', src: 'photos/' + p.photo, alt: '' }) : h('div', { class: 'thumb' }, icon(p)),
+        p.photo ? h('img', { class: 'thumb', src: '' + p.photo, alt: '' }) : h('div', { class: 'thumb' }, icon(p)),
         h('div', { class: 'mid' }, h('div', { class: 'name' }, p.name), h('div', { class: 'price' }, money(p.price * cart[id]))),
         stepper(id));
     });

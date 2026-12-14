@@ -1,182 +1,197 @@
 {
- "shop_name": "Gul Olami 🌸",
- "currency": "so'm",
- "banner": {
-  "small": "Bugun buyurtma, bugun yetkazish",
-  "title": "Tabiiy gullar har kuni yangi"
- },
- "categories": [
-  {
-   "id": "bouquet",
-   "name": "💐 Guldastalar",
-   "products": [
-    {
-     "id": "g1",
-     "name": "Atirgul guldastasi (11 ta)",
-     "price": 320000,
-     "desc": "Demo mahsulot. Narx va assortiment do'kon egasi bilan belgilanadi.",
-     "emoji": "🌹",
-     "bg": "#fdeaf1",
-     "old_price": 380000
-    },
-    {
-     "id": "g2",
-     "name": "Aralash guldasta (mini)",
-     "price": 180000,
-     "desc": "Demo mahsulot. Narx va assortiment do'kon egasi bilan belgilanadi.",
-     "emoji": "💐",
-     "bg": "#fdeaf1"
-    },
-    {
-     "id": "g3",
-     "name": "Lola guldastasi (15 ta)",
-     "price": 210000,
-     "desc": "Demo mahsulot. Narx va assortiment do'kon egasi bilan belgilanadi.",
-     "emoji": "🌷",
-     "bg": "#fdeaf1"
-    },
-    {
-     "id": "g4",
-     "name": "Pion guldastasi",
-     "price": 450000,
-     "desc": "Demo mahsulot. Narx va assortiment do'kon egasi bilan belgilanadi.",
-     "emoji": "🌸",
-     "bg": "#fdeaf1"
-    },
-    {
-     "id": "g5",
-     "name": "Kungaboqar guldastasi",
-     "price": 160000,
-     "desc": "Demo mahsulot. Narx va assortiment do'kon egasi bilan belgilanadi.",
-     "emoji": "🌻",
-     "bg": "#fdeaf1"
-    },
-    {
-     "id": "g6",
-     "name": "Oq atirgul (21 ta)",
-     "price": 520000,
-     "desc": "Demo mahsulot. Narx va assortiment do'kon egasi bilan belgilanadi.",
-     "emoji": "🤍",
-     "bg": "#fdeaf1",
-     "old_price": 600000
-    }
-   ]
-  },
-  {
-   "id": "pot",
-   "name": "🪴 Xonaki o'simliklar",
-   "products": [
-    {
-     "id": "g7",
-     "name": "Kaktus (kichik)",
-     "price": 45000,
-     "desc": "Demo mahsulot. Narx va assortiment do'kon egasi bilan belgilanadi.",
-     "emoji": "🌵",
-     "bg": "#eaf5ea"
-    },
-    {
-     "id": "g8",
-     "name": "Fikus",
-     "price": 140000,
-     "desc": "Demo mahsulot. Narx va assortiment do'kon egasi bilan belgilanadi.",
-     "emoji": "🪴",
-     "bg": "#eaf5ea"
-    },
-    {
-     "id": "g9",
-     "name": "Orkideya",
-     "price": 260000,
-     "desc": "Demo mahsulot. Narx va assortiment do'kon egasi bilan belgilanadi.",
-     "emoji": "🌺",
-     "bg": "#eaf5ea",
-     "old_price": 310000
-    },
-    {
-     "id": "g10",
-     "name": "Sukkulent to'plami (3 ta)",
-     "price": 90000,
-     "desc": "Demo mahsulot. Narx va assortiment do'kon egasi bilan belgilanadi.",
-     "emoji": "🌱",
-     "bg": "#eaf5ea"
-    },
-    {
-     "id": "g11",
-     "name": "Binafsha (siklamen)",
-     "price": 75000,
-     "desc": "Demo mahsulot. Narx va assortiment do'kon egasi bilan belgilanadi.",
-     "emoji": "🪻",
-     "bg": "#eaf5ea"
-    }
-   ]
-  },
-  {
-   "id": "gift",
-   "name": "🎁 Sovg'a to'plamlari",
-   "products": [
-    {
-     "id": "g12",
-     "name": "Gul + shokolad",
-     "price": 280000,
-     "desc": "Demo mahsulot. Narx va assortiment do'kon egasi bilan belgilanadi.",
-     "emoji": "🍫",
-     "bg": "#fff3e0"
-    },
-    {
-     "id": "g13",
-     "name": "Gul + o'yinchoq ayiq",
-     "price": 340000,
-     "desc": "Demo mahsulot. Narx va assortiment do'kon egasi bilan belgilanadi.",
-     "emoji": "🧸",
-     "bg": "#fff3e0",
-     "old_price": 390000
-    },
-    {
-     "id": "g14",
-     "name": "Gul + sharlar",
-     "price": 230000,
-     "desc": "Demo mahsulot. Narx va assortiment do'kon egasi bilan belgilanadi.",
-     "emoji": "🎈",
-     "bg": "#fff3e0"
-    },
-    {
-     "id": "g15",
-     "name": "Tug'ilgan kun to'plami",
-     "price": 420000,
-     "desc": "Demo mahsulot. Narx va assortiment do'kon egasi bilan belgilanadi.",
-     "emoji": "🎂",
-     "bg": "#fff3e0"
-    }
-   ]
-  },
-  {
-   "id": "extra",
-   "name": "🎀 Qo'shimcha",
-   "products": [
-    {
-     "id": "g16",
-     "name": "Sovg'a o'rami",
-     "price": 15000,
-     "desc": "Demo mahsulot. Narx va assortiment do'kon egasi bilan belgilanadi.",
-     "emoji": "🎀",
-     "bg": "#f1ecfa"
-    },
-    {
-     "id": "g17",
-     "name": "Tabrik kartochkasi",
-     "price": 8000,
-     "desc": "Demo mahsulot. Narx va assortiment do'kon egasi bilan belgilanadi.",
-     "emoji": "💌",
-     "bg": "#f1ecfa"
-    },
-    {
-     "id": "g18",
-     "name": "Guldon (shisha)",
-     "price": 65000,
-     "desc": "Demo mahsulot. Narx va assortiment do'kon egasi bilan belgilanadi.",
-     "emoji": "🏺",
-     "bg": "#f1ecfa"
-    }
-   ]
-  }
- ]
+    "shop_name":  "Gul Olami 🌸",
+    "currency":  "so\u0027m",
+    "banner":  {
+                   "small":  "Bugun buyurtma, bugun yetkazish",
+                   "title":  "Tabiiy gullar har kuni yangi"
+               },
+    "categories":  [
+                       {
+                           "id":  "bouquet",
+                           "name":  "💐 Guldastalar",
+                           "products":  [
+                                            {
+                                                "id":  "g1",
+                                                "name":  "Atirgul guldastasi (11 ta)",
+                                                "price":  320000,
+                                                "desc":  "Demo mahsulot. Narx va assortiment do\u0027kon egasi bilan belgilanadi.",
+                                                "emoji":  "🌹",
+                                                "bg":  "#fdeaf1",
+                                                "old_price":  380000,
+                                                "photo":  "r1.jpg",
+                                                "extra":  [
+                                                              "r7.jpg"
+                                                          ]
+                                            },
+                                            {
+                                                "id":  "g2",
+                                                "name":  "Aralash guldasta (mini)",
+                                                "price":  180000,
+                                                "desc":  "Demo mahsulot. Narx va assortiment do\u0027kon egasi bilan belgilanadi.",
+                                                "emoji":  "💐",
+                                                "bg":  "#fdeaf1",
+                                                "photo":  "r2.jpg",
+                                                "extra":  [
+                                                              "r8.jpg"
+                                                          ]
+                                            },
+                                            {
+                                                "id":  "g3",
+                                                "name":  "Lola guldastasi (15 ta)",
+                                                "price":  210000,
+                                                "desc":  "Demo mahsulot. Narx va assortiment do\u0027kon egasi bilan belgilanadi.",
+                                                "emoji":  "🌷",
+                                                "bg":  "#fdeaf1",
+                                                "photo":  "r3.jpg"
+                                            },
+                                            {
+                                                "id":  "g4",
+                                                "name":  "Pion guldastasi",
+                                                "price":  450000,
+                                                "desc":  "Demo mahsulot. Narx va assortiment do\u0027kon egasi bilan belgilanadi.",
+                                                "emoji":  "🌸",
+                                                "bg":  "#fdeaf1",
+                                                "photo":  "r4.jpg"
+                                            },
+                                            {
+                                                "id":  "g5",
+                                                "name":  "Kungaboqar guldastasi",
+                                                "price":  160000,
+                                                "desc":  "Demo mahsulot. Narx va assortiment do\u0027kon egasi bilan belgilanadi.",
+                                                "emoji":  "🌻",
+                                                "bg":  "#fdeaf1",
+                                                "photo":  "r5.jpg"
+                                            },
+                                            {
+                                                "id":  "g6",
+                                                "name":  "Oq atirgul (21 ta)",
+                                                "price":  520000,
+                                                "desc":  "Demo mahsulot. Narx va assortiment do\u0027kon egasi bilan belgilanadi.",
+                                                "emoji":  "🤍",
+                                                "bg":  "#fdeaf1",
+                                                "old_price":  600000,
+                                                "photo":  "r6.jpg",
+                                                "extra":  [
+                                                              "r9.jpg"
+                                                          ]
+                                            }
+                                        ]
+                       },
+                       {
+                           "id":  "pot",
+                           "name":  "🪴 Xonaki o\u0027simliklar",
+                           "products":  [
+                                            {
+                                                "id":  "g7",
+                                                "name":  "Kaktus (kichik)",
+                                                "price":  45000,
+                                                "desc":  "Demo mahsulot. Narx va assortiment do\u0027kon egasi bilan belgilanadi.",
+                                                "emoji":  "🌵",
+                                                "bg":  "#eaf5ea"
+                                            },
+                                            {
+                                                "id":  "g8",
+                                                "name":  "Fikus",
+                                                "price":  140000,
+                                                "desc":  "Demo mahsulot. Narx va assortiment do\u0027kon egasi bilan belgilanadi.",
+                                                "emoji":  "🪴",
+                                                "bg":  "#eaf5ea"
+                                            },
+                                            {
+                                                "id":  "g9",
+                                                "name":  "Orkideya",
+                                                "price":  260000,
+                                                "desc":  "Demo mahsulot. Narx va assortiment do\u0027kon egasi bilan belgilanadi.",
+                                                "emoji":  "🌺",
+                                                "bg":  "#eaf5ea",
+                                                "old_price":  310000
+                                            },
+                                            {
+                                                "id":  "g10",
+                                                "name":  "Sukkulent to\u0027plami (3 ta)",
+                                                "price":  90000,
+                                                "desc":  "Demo mahsulot. Narx va assortiment do\u0027kon egasi bilan belgilanadi.",
+                                                "emoji":  "🌱",
+                                                "bg":  "#eaf5ea"
+                                            },
+                                            {
+                                                "id":  "g11",
+                                                "name":  "Binafsha (siklamen)",
+                                                "price":  75000,
+                                                "desc":  "Demo mahsulot. Narx va assortiment do\u0027kon egasi bilan belgilanadi.",
+                                                "emoji":  "🪻",
+                                                "bg":  "#eaf5ea"
+                                            }
+                                        ]
+                       },
+                       {
+                           "id":  "gift",
+                           "name":  "🎁 Sovg\u0027a to\u0027plamlari",
+                           "products":  [
+                                            {
+                                                "id":  "g12",
+                                                "name":  "Gul + shokolad",
+                                                "price":  280000,
+                                                "desc":  "Demo mahsulot. Narx va assortiment do\u0027kon egasi bilan belgilanadi.",
+                                                "emoji":  "🍫",
+                                                "bg":  "#fff3e0"
+                                            },
+                                            {
+                                                "id":  "g13",
+                                                "name":  "Gul + o\u0027yinchoq ayiq",
+                                                "price":  340000,
+                                                "desc":  "Demo mahsulot. Narx va assortiment do\u0027kon egasi bilan belgilanadi.",
+                                                "emoji":  "🧸",
+                                                "bg":  "#fff3e0",
+                                                "old_price":  390000
+                                            },
+                                            {
+                                                "id":  "g14",
+                                                "name":  "Gul + sharlar",
+                                                "price":  230000,
+                                                "desc":  "Demo mahsulot. Narx va assortiment do\u0027kon egasi bilan belgilanadi.",
+                                                "emoji":  "🎈",
+                                                "bg":  "#fff3e0"
+                                            },
+                                            {
+                                                "id":  "g15",
+                                                "name":  "Tug\u0027ilgan kun to\u0027plami",
+                                                "price":  420000,
+                                                "desc":  "Demo mahsulot. Narx va assortiment do\u0027kon egasi bilan belgilanadi.",
+                                                "emoji":  "🎂",
+                                                "bg":  "#fff3e0"
+                                            }
+                                        ]
+                       },
+                       {
+                           "id":  "extra",
+                           "name":  "🎀 Qo\u0027shimcha",
+                           "products":  [
+                                            {
+                                                "id":  "g16",
+                                                "name":  "Sovg\u0027a o\u0027rami",
+                                                "price":  15000,
+                                                "desc":  "Demo mahsulot. Narx va assortiment do\u0027kon egasi bilan belgilanadi.",
+                                                "emoji":  "🎀",
+                                                "bg":  "#f1ecfa"
+                                            },
+                                            {
+                                                "id":  "g17",
+                                                "name":  "Tabrik kartochkasi",
+                                                "price":  8000,
+                                                "desc":  "Demo mahsulot. Narx va assortiment do\u0027kon egasi bilan belgilanadi.",
+                                                "emoji":  "💌",
+                                                "bg":  "#f1ecfa"
+                                            },
+                                            {
+                                                "id":  "g18",
+                                                "name":  "Guldon (shisha)",
+                                                "price":  65000,
+                                                "desc":  "Demo mahsulot. Narx va assortiment do\u0027kon egasi bilan belgilanadi.",
+                                                "emoji":  "🏺",
+                                                "bg":  "#f1ecfa"
+                                            }
+                                        ]
+                       }
+                   ]
 }
